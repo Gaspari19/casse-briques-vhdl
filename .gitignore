@@ -1,0 +1,11 @@
+*.cf
+*.o
+*.jou
+*.log
+.Xil/
+*.cache/
+*.runs/
+*.sim/
+*.gen/
+*.hw/
+*.ip_user_files/
